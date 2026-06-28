@@ -70,24 +70,30 @@ uv run python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 
 1. Регистрация нового пользователя (POST /auth/register)
    Создание новой учетной записи пользователя в базе данных. Возвращает статус 201 Created.
-   Скриншот: \screenshots\01_register.png
+
+   Скриншот: ![\screenshots\01_register.png](https://github.com/laerlass/llm-fastapi-proxy/blob/main/screenshots/01_register.png)
 
 2. Аутентификация и получение JWT (POST /auth/login)
    Валидация учетных данных и генерация токера доступа. Возвращает статус 200 OK.
-   Скриншот: \screenshots\02_login.png
+
+   Скриншот: ![\screenshots\02_login.png](https://github.com/laerlass/llm-fastapi-proxy/blob/main/screenshots/02_login.png)
 
 3. Авторизация сессии в Swagger UI
    Привязка сгенерированного Bearer токена к заголовкам запросов Swagger UI.
-   Скриншот: \screenshots\03_authorize.png
+
+   Скриншот: ![\screenshots\03_authorize.png](https://github.com/laerlass/llm-fastapi-proxy/blob/main/screenshots/03_authorize.png)
 
 4. Отправка контекстного запроса к LLM (POST /chat)
    Асинхронное проксирование запроса к API OpenRouter (модель автоматически подбирается через слаг openrouter/auto). Возвращает статус 200 OK.
-   Скриншот: \screenshots\04_chat_post.png
+
+   Скриншот: ![\screenshots\04_chat_post.png](https://github.com/laerlass/llm-fastapi-proxy/blob/main/screenshots/04_chat_post.png)
 
 5. Получение истории диалога (GET /chat/history)
    Извлечение хронологической цепочки сообщений (контекста) текущего авторизованного пользователя из базы данных. Возвращает статус 200 OK.
-   Скриншот: \screenshots\05_chat_get_history.png
+
+   Скриншот: ![\screenshots\05_chat_get_history.png](https://github.com/laerlass/llm-fastapi-proxy/blob/main/screenshots/05_chat_get_history.png)
 
 6. Полная очистка контекста (DELETE /chat/history)
    Каскадное удаление всех сообщений из истории текущего пользователя. Возвращает статус 204 No Content.
-   Скриншот: \screenshots\06_chat_delete_history.png
+
+   Скриншот: ![\screenshots\06_chat_delete_history.png](https://github.com/laerlass/llm-fastapi-proxy/blob/main/screenshots/06_chat_delete_history.png)
